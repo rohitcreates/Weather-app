@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <button id="theme-toggle">🌙 Dark Mode</button>
+
+        <h2>Weather App</h2>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name...">
+            <button id="search-btn">Search</button>
+        </div>
+
+        <p id="error-msg" class="hide">City not found. Try again.</p>
+
+        <div class="weather hide">
+            <img id="weather-icon" src="images/clear.png">
+
+            <h1 id="temp">0°C</h1>
+            <h3 id="city-name">City</h3>
+
+            <div class="details">
+                <div class="info">
+                    <img src="images/humidity.png">
+                    <p id="humidity">Humidity: 0%</p>
+                </div>
+                <div class="info">
+                    <img src="images/wind.png">
+                    <p id="wind">Wind: 0 km/h</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

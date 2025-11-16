@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #bfe9ff, #ffecd2);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: #fff;
+    width: 350px;
+    padding: 2rem;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    animation: fadeIn 0.7s ease;
+}
+
+h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.2rem;
+}
+
+#city-input {
+    flex: 1;
+    padding: 0.7rem;
+    border-radius: 10px;
+    border: 1px solid #aaa;
+    outline: none;
+}
+
+#search-btn {
+    padding: 0.7rem 1rem;
+    border: none;
+    background: #4aa5ff;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#search-btn:hover {
+    background: #1d8bff;
+}
+
+.weather img {
+    width: 100px;
+    margin-bottom: 10px;
+}
+
+.weather h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 1rem;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.info img {
+    width: 35px;
+}
+
+.hide {
+    display: none;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+
+
+#theme-toggle {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    padding: 8px 14px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+#theme-toggle:hover {
+    background: #555;
+}
+
+
+.dark-mode {
+    background: linear-gradient(135deg, #121212, #1f1f1f);
+    color: white;
+}
+
+.dark-mode .container {
+    background: #232323;
+    color: white;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+.dark-mode input {
+    background: #2c2c2c;
+    color: #fff;
+    border: 1px solid #444;
+}
+
+.dark-mode #search-btn {
+    background: #8b5cf6;
+}
+
+.dark-mode #search-btn:hover {
+    background: #7c3aed;
+}
+
+.dark-mode .info img {
+    filter: brightness(0.8);
+}
+
+.dark-mode #theme-toggle {
+    background: #eee;
+    color: #111;
+}
+
+
+
+.dark-mode .details img {
+    filter: brightness(0) invert(1);
+}
+
